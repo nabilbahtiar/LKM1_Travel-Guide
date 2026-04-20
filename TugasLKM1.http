@@ -1,0 +1,6 @@
+@TugasLKM1_HostAddress = http://localhost:5029
+
+GET {{TugasLKM1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
